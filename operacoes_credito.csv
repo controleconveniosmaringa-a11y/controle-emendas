@@ -30,12 +30,12 @@ EMPENHO,REPASSE,FORNECEDOR,TIPO DE DOCUMENTO,Nº DOCUMENTO,VALOR DESPESA,DESCRI�
 ,,Resgate Aplicação,,,,,2° repasse,,,USINA FOTOVOLTAICA
 ,,CAIXA ,,,,,2° repasse,,,USINA FOTOVOLTAICA
 ,"20.000.000,00",,,,,,3° repasse,"20.000.000,00",,USINA FOTOVOLTAICA
-42012/2026,,SIAL CONSTRUCOES CIVIS LTDA,NOTA FISCAL,170,"(456.824,72)",Contrapartida Eixo Monumental,3° repasse,"19.543.175,28",https://drive.google.com/file/d/1zwa5bsEE0aq-CAyZG3ADFilI_gGZXwch/view?usp=drive_link,USINA FOTOVOLTAICA
+42012/2026,,Contrapartida Eixo Monumental,,,"(456.824,72)",Contrapartida Eixo Monumental,3° repasse,"19.543.175,28",,USINA FOTOVOLTAICA
 42012/2026,,CONTRAPARTIDA - EIXO,,,"(734.000,00)",Contrapartida Eixo Monumental,3° repasse,"18.809.175,28",https://drive.google.com/file/d/1MH50fOnWuQ444dnhmwaSSaT-r8mH0lQK/view?usp=drive_link,USINA FOTOVOLTAICA
-,,CONTRAPARTIDA - Reforma no Complexo Esportivo da Vila Olímpica,,,"(211.698,88)",CONTRAPARTIDA - Reforma no Complexo Esportivo da Vila Olímpica,3° repasse,"18.597.476,40",https://drive.google.com/file/d/1MH50fOnWuQ444dnhmwaSSaT-r8mH0lQK/view?usp=drive_link,USINA FOTOVOLTAICA
+,,CONTRAPARTIDA - Reforma no Complexo Esportivo da Vila Olímpica,,,"(211.698,88)",CONTRAPARTIDA - Reforma no Complexo Esportivo da Vila Olímpica,3° repasse,"18.597.476,40",,USINA FOTOVOLTAICA
 45538/2026,,ORDEM DOS AGOSTINIANOS RECOLETOS - PROVINCIA DE SANTO TOMAS DE VILANOVA,,,"(567.914,74)",Desapropriação,3° repasse,"18.029.561,66",https://drive.google.com/file/d/1kYsULN5x56YKnDIE9Nf7fywtwkKjs-sK/view?usp=drive_link,USINA FOTOVOLTAICA
-35079/2026,,MITRA ARQUIDIOCESANA DE MARINGÁ - ARQUIDIOCESE DE MARINGÁ,,,"(490.264,69)",Desapropriação,3° repasse,"17.539.296,97",https://drive.google.com/file/d/1zwa5bsEE0aq-CAyZG3ADFilI_gGZXwch/view?usp=drive_link,USINA FOTOVOLTAICA
-35078/2026,,CERVARO PARTICIPACOES LTDA,,,"(250.059,24)",Desapropriação,3° repasse,"17.289.237,73",,USINA FOTOVOLTAICA
+35079/2026,,MITRA ARQUIDIOCESANA DE MARINGÁ - ARQUIDIOCESE DE MARINGÁ,,,"(490.264,69)",Desapropriação,3° repasse,"17.539.296,97",https://drive.google.com/file/d/1QWD13puy-MjFAaO0t6l9tiIvHSIi3Oyc/view?usp=drive_link,USINA FOTOVOLTAICA
+35078/2026,,CERVARO PARTICIPACOES LTDA,,,"(250.059,24)",Desapropriação,3° repasse,"17.289.237,73",https://drive.google.com/file/d/10y5l9e6OGwH71k4o0Eu4shPAv-mIELW7/view?usp=drive_link,USINA FOTOVOLTAICA
 ,"35.000.000,00",,,,,,1° repasse,"35.000.000,00",,FINISA
 28358/2024,,TRADICAO CONSTRUCOES CIVIS - EIRELI,Nota Fiscal,452,"(300.628,76)",CENTRO ESPORTIVO TRÊS LAGOAS,1° repasse,"34.699.371,24",,FINISA
 28358/2024,,TRADICAO CONSTRUCOES CIVIS - EIRELI,Nota Fiscal,453,"(324.443,85)",CENTRO ESPORTIVO TRÊS LAGOAS,1° repasse,"34.374.927,39",,FINISA
@@ -365,3 +365,5 @@ Contrapartida - Honorato Vecchi - Transferegov 967927/2024,,,,,"(216.118,94)",Ce
  25659/2026,,SIAL CONSTRUCOES CIVIS LTDA,Nota Fiscal,194,"(5.311,10)",Eixo Monumental,6° repasse,"7.967.128,75",https://drive.google.com/file/d/1e5ACryjN6zcUC7T_0WO7D4s4wSX9I-v8/view?usp=drive_link,FINISA
 37279/2026,,CONSTRUTORA DEL PLATA LTDA,Nota Fiscal,52,"(10.187,30)",Ampliação do centro esportivo Doutor Luiz Moreira de Carvalho ,6° repasse,"7.956.941,45",https://drive.google.com/file/d/1gu5-kfqGIVbIq2S-svD5EGW3yMB26_Gi/view?usp=drive_link,FINISA
 45539/2026,,ORDEM DOS AGOSTINIANOS RECOLETOS - PROVINCIA DE SANTO TOMAS DE VILANOVA,Escritura,,"(1.004.082,49)",Desapropriação ,6° repasse,"6.952.858,96",https://drive.google.com/file/d/1WaRuOZpsuVQmX1w-LrDsy-3iBFolH7P3/view?usp=drive_link,FINISA
+40901/2025,,"IMPLANTA CONSTRUCOES, INCORPORACOES E SERVICOS DE ENGENHARIA",Nota Fiscal,117,"(26.557,12)",hospital municipal,6° repasse,"6.926.301,84",https://drive.google.com/file/d/1CvrG18FAWuWNEMUhlcMwT8CFpWywD7YW/view?usp=drive_link,FINISA
+40902/2025,,"IMPLANTA CONSTRUCOES, INCORPORACOES E SERVICOS DE ENGENHARIA",Nota Fiscal,,"(1.379,71)",hospital municipal,6° repasse,"6.924.922,13",https://drive.google.com/file/d/1pt5ypO4rITgYY2v8-e6sD610WoBuH0Jt/view?usp=drive_link,FINISA
